@@ -14,7 +14,7 @@
                 Console.Write($"Enter the price of that product {i + 1}: ");
                 productPrices[i] = Convert.ToDouble(Console.ReadLine());
 
-
+              
             }
     }
 }
